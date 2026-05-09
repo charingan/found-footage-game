@@ -1,0 +1,122 @@
+[
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootage.Build.cs",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootage.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootage.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageCharacter.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageCharacter.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageGameMode.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageGameMode.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootagePickUpComponent.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootagePickUpComponent.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageProjectile.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageProjectile.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageWeaponComponent.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\BackroomFootageWeaponComponent.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\FlashlightItem.cpp",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	},
+	{
+		"file": "D:\\Unreal Engine Projects\\BackroomFootage\\Source\\BackroomFootage\\FlashlightItem.h",
+		"arguments": [
+			"D:\\Visual Studio 2022\\Community\\VC\\Tools\\MSVC\\14.43.34808\\bin\\Hostx64\\x64\\cl.exe",
+			"@D:\\Unreal Engine Projects\\BackroomFootage\\.vscode\\compileCommands_BackroomFootage\\BackroomFootage.1.rsp"
+		],
+		"directory": "D:\\UE_5.5\\Engine\\Source"
+	}
+]

@@ -1,0 +1,13 @@
+/.git
+/.vscode
+/Content
+/Intermediate
+/Saved
+/Binaries
+/Build
+/DerivedDataCache
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.suo
