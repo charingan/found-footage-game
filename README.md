@@ -28,9 +28,6 @@ Improve enemy AI</br>
 Add additional Backrooms-inspired areas</br>
 Improve atmosphere, lighting, and sound</br>
 Add more horror elements</br>
-📸 Screenshots</br>
-
-Screenshots will be added as development progresses.</br>
 
 📄 License</br>
 
